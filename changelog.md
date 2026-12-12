@@ -2,7 +2,6 @@
 
 ## New
 - Experimental 4K 60 fps recording and playback (toggle in Action)
-- Optional 30 media volume steps
 - Optional 24-bit speaker audio (experimental)
 - Fewer debug logs (Bluetooth snoop, atrace), applied at install
 - App compaction disabled and background drain auto-restrict enabled at install and every boot
