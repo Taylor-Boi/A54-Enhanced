@@ -1,4 +1,4 @@
-# A54 Enhanced v2.39
+# A54 Enhanced v3.0
 
 ## New
 - Experimental 4K 60 fps recording and playback (toggle in Action)
