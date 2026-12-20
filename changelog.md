@@ -1,13 +1,13 @@
-# A54 Enhanced v3.0
+# A54 Enhanced v3.1
 
-## New
-- Experimental 4K 60 fps recording and playback (toggle in Action)
-- Optional 24-bit speaker audio (experimental)
-- Background drain auto-restrict enabled; it and app compaction are also applied at install
-- Fewer debug logs (Bluetooth snoop, atrace), applied at install
-- New camera-feature.xml, organized by section
-- Log video LUT (`3DLUT.cube`)
+## Fixes
+- 4K 60 fps: no longer lost after reinstall
+- Front camera: video switch fixed
+- Camera: no freeze when tapping the screen in photo mode
 
 ## Changes
-- Launcher animation type `HighEnd`
-- Dual recording and Pro video zoom rocker disabled in the camera
+- Cached processes limit 24, app compaction off, swappiness 60 (flags kept across boots)
+- Camera: touch AF, ultra-wide Pro video, 21:9 and extra resolutions, Pro video zoom rocker, video softening
+- Camera: Live Blur and Ultra HDR off
+- Camera: video HDR, HDR10, HLG and Log video removed
+- More modes reordered
